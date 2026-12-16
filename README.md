@@ -1,3 +1,5 @@
+<p align="center"><img src="README-banner.svg" alt="Vortex Bypass Minecraft Forge mod" width="100%"></p>
+
 # Vortex Bypass
 
 Forge-мод (MC 1.20.1, Forge 47.4.10), который пропускает экран лицензии сборки Vortex и открывает обычное главное меню Minecraft.
