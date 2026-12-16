@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151b16"/><stop offset="1" stop-color="#252a25"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#92bd6b"/><stop offset="1" stop-color="#d6b66e"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#92bd6b" stop-opacity=".22"/><stop offset="1" stop-color="#92bd6b" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7ddce" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="160" r="285" fill="url(#glow)"/>
+  <path d="M0 292H1200" stroke="url(#edge)" stroke-opacity=".8" stroke-width="2"/>
+  <rect x="70" y="62" width="7" height="31" rx="3" fill="#92bd6b"/>
+  <text x="98" y="82" fill="#92bd6b" font-size="15" font-weight="700" letter-spacing="3" font-family="Arial, sans-serif">MINECRAFT FORGE  /  1.20.1</text>
+  <text x="94" y="158" fill="#f1eee5" font-size="53" font-weight="700" letter-spacing="-1.5" font-family="Arial, 'Segoe UI', sans-serif">Vortex Bypass</text>
+  <text x="98" y="205" fill="#c1c5bb" font-size="19" font-family="Arial, 'Segoe UI', sans-serif">A small utility mod for a smoother test workflow</text>
+  <rect x="98" y="249" width="126" height="3" rx="2" fill="#92bd6b"/>
+  <text x="98" y="273" fill="#8f9a8f" font-size="12" letter-spacing="3" font-family="monospace">GA4IGNIDA  /  OPEN SOURCE PROJECT</text>
+  <g transform="translate(814 55)">
+      <path d="M145 16l92 48v105l-92 49-92-49V64z" fill="#243426" stroke="#92bd6b" stroke-width="2"/>
+      <path d="M145 16v105l92 48V64z" fill="#3a5738" stroke="#92bd6b" stroke-width="1.5"/>
+      <path d="M145 121l-92 48V64l92-48z" fill="#304831" stroke="#92bd6b" stroke-width="1.5"/>
+      <path d="M145 121v97l92-49V64z" fill="#253b2a" stroke="#92bd6b" stroke-width="1.5"/>
+      <path d="M53 64l92 57 92-57" fill="none" stroke="#b4d38b" stroke-width="2" opacity=".8"/>
+      <rect x="190" y="175" width="116" height="45" rx="8" fill="#242b20" stroke="#d6b66e" stroke-width="1.5"/>
+      <text x="248" y="203" text-anchor="middle" fill="#e3d3a6" font-size="12" letter-spacing="2" font-family="monospace">TITLE SCREEN</text>
+    </g>
+  <rect x="1" y="1" width="1198" height="328" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
